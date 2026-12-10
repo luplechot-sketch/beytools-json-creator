@@ -1,0 +1,92 @@
+{
+  "name": "Piece",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string"
+    },
+    "system": {
+      "type": "string",
+      "enum": [
+        "BX",
+        "BX Infinity",
+        "UX",
+        "UX Infinity",
+        "CX",
+        "CX Infinity"
+      ]
+    },
+    "piece_type": {
+      "type": "string",
+      "enum": [
+        "Blade",
+        "Ratchet",
+        "Bit",
+        "Bladeratchet",
+        "Lock Chip",
+        "Main Blade",
+        "Assist Blade",
+        "Overblade",
+        "Metal Blade",
+        "Integrated Bit"
+      ]
+    },
+    "spin_direction": {
+      "type": "string",
+      "enum": [
+        "Left",
+        "Right",
+        "Both"
+      ]
+    },
+    "gimmick": {
+      "type": "boolean"
+    },
+    "weight": {
+      "type": "number"
+    },
+    "attack": {
+      "type": "number"
+    },
+    "defense": {
+      "type": "number"
+    },
+    "stamina": {
+      "type": "number"
+    },
+    "height": {
+      "type": "number"
+    },
+    "burst": {
+      "type": "number"
+    },
+    "dash": {
+      "type": "number"
+    },
+    "variants": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "image": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "images": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "required": [
+    "name",
+    "system",
+    "piece_type"
+  ]
+}

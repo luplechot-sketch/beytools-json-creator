@@ -1,0 +1,66 @@
+{
+  "name": "Combo",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string"
+    },
+    "system": {
+      "type": "string",
+      "enum": [
+        "BX",
+        "BX Infinity",
+        "UX",
+        "UX Infinity",
+        "CX",
+        "CX Infinity"
+      ]
+    },
+    "spin_direction": {
+      "type": "string",
+      "enum": [
+        "Left",
+        "Right",
+        "Both"
+      ]
+    },
+    "parts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "piece_type": {
+            "type": "string"
+          },
+          "piece_id": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "variants": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "image": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "images": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "required": [
+    "name",
+    "system"
+  ]
+}
